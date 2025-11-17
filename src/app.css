@@ -1,0 +1,137 @@
+/* GENERAL */
+body {
+  background: #f9f9f9;
+  margin: 0;
+}
+
+.loading-screen {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #0f0f0f;
+  color: white;
+}
+
+/* LANDING PAGE */
+.landing-container {
+  height: 100vh;
+  background: #0f0f0f;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.landing-title {
+  font-size: 3.5rem;
+  font-weight: 900;
+  margin-bottom: 20px;
+}
+
+.enter-btn {
+  background: #cc0000;
+  border: none;
+  padding: 10px 25px;
+  color: white;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.enter-btn:hover {
+  background: #a30000;
+}
+
+/************** YOUTUBE STYLE ***************/
+
+.youtube-navbar {
+  height: 56px;
+  background: #0f0f0f;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 2000;
+}
+
+.brand-logo {
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.profile-icon {
+  background: #cc0000;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+/* MAIN CONTENT AREA */
+.youtube-content {
+  padding-top: 80px;
+  width: 100%;
+  max-width: 1500px;
+  margin: auto;
+  display: grid;
+  gap: 20px;
+}
+
+/* CARD GRID STYLE */
+.cars-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  border: none;
+  background: white;
+  cursor: pointer;
+  transition: transform 0.2s ease-in-out;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+.card img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  background: #dcdcdc;
+}
+
+.card-title {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.card-text {
+  font-size: 0.85rem;
+  color: #606060;
+}
+
+.youtube-footer {
+  text-align: center;
+  padding: 15px 0;
+  background: #e8e8e8;
+  color: #555;
+  margin-top: 30px;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .youtube-content {
+    padding: 80px 16px 16px 16px;
+  }
+}
